@@ -1,0 +1,16 @@
+student_id,name,age,university,major,current_skills,experience_level,preferred_location
+1,John Smith,22,Stanford University,Computer Science,"Python,Java,JavaScript,SQL,HTML,CSS",Beginner,Fremont
+2,Sarah Johnson,21,MIT,Data Science,"Python,R,SQL,Pandas,Statistics,Machine Learning",Beginner,Boston
+3,Michael Chen,23,UC Berkeley,Software Engineering,"Java,Python,React,Node.js,JavaScript,MySQL",Mid Level,San Francisco
+4,Emma Davis,22,Harvard,Computer Science,"JavaScript,React,HTML,CSS,TypeScript,Redux",Beginner,Cambridge
+5,David Wilson,24,Carnegie Mellon,Computer Science,"C++,Python,Java,Algorithms,Data Structures,Testing",Mid Level,Pittsburgh
+6,Lisa Anderson,21,Georgia Tech,Information Technology,"Python,SQL,Security,Networking,AWS,Azure",Beginner,Atlanta
+7,James Brown,23,University of Washington,Software Engineering,"JavaScript,Node.js,React,Express,PostgreSQL,MongoDB",Mid Level,Seattle
+8,Maria Garcia,22,Caltech,Computer Science,"Python,Machine Learning,Deep Learning,PyTorch,TensorFlow,NLP",Mid Level,Pasadena
+9,Robert Taylor,24,Princeton,Electrical Engineering,"C,Embedded Systems,Python,Verilog,DSP,Hardware",Mid Level,Princeton
+10,Jennifer Lee,21,UC San Diego,Computer Engineering,"C++,Python,Java,Algorithms,System Design,Testing",Beginner,San Diego
+11,Christopher Miller,23,UT Austin,Computer Science,"Java,Python,JavaScript,React,SQL,NoSQL",Mid Level,Austin
+12,Ashley Thomas,22,Northwestern,Information Systems,"SQL,Python,Excel,Analytics,Project Management,Agile",Beginner,Chicago
+13,Daniel Jackson,24,University of Illinois,Computer Science,"Python,Java,C++,Algorithms,Data Structures,Testing",Mid Level,Champaign
+14,Michelle White,21,Purdue,Computer Science,"Python,R,SQL,Machine Learning,Statistics,Data Visualization",Beginner,West Lafayette
+15,Kevin Martinez,23,UC Los Angeles,Software Engineering,"JavaScript,React,Node.js,Python,MySQL,Testing",Mid Level,Los Angeles

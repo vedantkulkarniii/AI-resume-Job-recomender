@@ -1,0 +1,16 @@
+job_id,job_title,company,location,required_skills,experience_level,salary_range
+1,Software Engineer,Google,Mountain View,"Python,Java,JavaScript,React,Docker,Kubernetes",Mid Level,12-18
+2,Data Scientist,Microsoft,Seattle,"Python,R,SQL,Machine Learning,Pandas,Statistics",Senior Level,15-22
+3,Frontend Developer,Amazon,Seattle,"JavaScript,React,HTML,CSS,TypeScript,Redux",Mid Level,10-15
+4,Backend Engineer,Netflix,Los Gatos,"Java,Python,Node.js,REST APIs,Microservices,AWS",Senior Level,16-24
+5,DevOps Engineer,Spotify,Stockholm,"Docker,Kubernetes,AWS,Terraform,Jenkins,Git",Mid Level,13-19
+6,Full Stack Developer,Meta,New York,"JavaScript,React,Node.js,Python,PostgreSQL,MongoDB",Mid Level,12-17
+7,Machine Learning Engineer,OpenAI,San Francisco,"Python,PyTorch,TensorFlow,Deep Learning,NLP,Computer Vision",Senior Level,18-28
+8,Cybersecurity Analyst,Cisco,San Jose,"Security,Firewalls,SIEM,Incident Response,Network Security,Compliance",Mid Level,11-16
+9,Product Manager,Apple,Cupertino,"Product Strategy,User Research,Agile,Analytics,Leadership,Communication",Senior Level,14-20
+10,UI/UX Designer,Adobe,San Jose,"Figma,Sketch,User Research,Prototyping,Interaction Design,Visual Design",Mid Level,9-14
+11,Cloud Engineer,AWS,Seattle,"AWS,Azure,Docker,Kubernetes,Terraform,CI/CD",Mid Level,13-18
+12,Big Data Engineer,Netflix,Los Gatos,"Hadoop,Spark,Kafka,Scala,SQL,NoSQL",Senior Level,17-25
+13,Mobile Developer,Google,Mountain View,"Kotlin,Swift,Android,iOS,React Native,Flutter",Mid Level,11-16
+14,QA Engineer,Microsoft,Seattle,"Testing,Selenium,JUnit,CI/CD,Manual Testing,Automation",Mid Level,9-13
+15,Blockchain Developer,IBM,New York,"Blockchain,Ethereum,Solidity,Smart Contracts,Cryptography,Web3",Senior Level,16-24
